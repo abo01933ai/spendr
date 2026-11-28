@@ -2,15 +2,22 @@
   "month": "2026-11",
   "year": 2026,
   "monthNum": 11,
-  "total": -138545.0,
+  "total": -162844.0,
   "fixedTotal": -51324.0,
-  "variableTotal": -87221.0,
+  "variableTotal": -111520.0,
   "categories": [
     {
       "category": "美容",
       "amount": -41380.0,
       "icon": "💇",
       "color": "#C084FC",
+      "group": "variable"
+    },
+    {
+      "category": "交通",
+      "amount": -24453.0,
+      "icon": "🚗",
+      "color": "#38BDF8",
       "group": "variable"
     },
     {
@@ -22,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -14966.0,
+      "amount": -15112.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -95,13 +102,6 @@
       "amount": -1500.0,
       "icon": "🙏",
       "color": "#6EE7B7",
-      "group": "variable"
-    },
-    {
-      "category": "交通",
-      "amount": -300.0,
-      "icon": "🚗",
-      "color": "#38BDF8",
       "group": "variable"
     }
   ],
@@ -873,6 +873,36 @@
           "group": "variable"
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "total": -24299.0,
+      "items": [
+        {
+          "date": "2026-11-28",
+          "category": "餐點",
+          "item": "7-11",
+          "amount": -146.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-28",
+          "category": "交通",
+          "item": "加油",
+          "amount": -153.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-28",
+          "category": "交通",
+          "item": "租車位（年租）",
+          "amount": -24000.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
     }
   ],
   "transactions": [
@@ -1522,6 +1552,30 @@
       "item": "麻古",
       "amount": -65.0,
       "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "餐點",
+      "item": "7-11",
+      "amount": -146.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "交通",
+      "item": "加油",
+      "amount": -153.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-28",
+      "category": "交通",
+      "item": "租車位（年租）",
+      "amount": -24000.0,
+      "icon": "🚗",
       "group": "variable"
     }
   ]

@@ -2,9 +2,9 @@
   "month": "2026-11",
   "year": 2026,
   "monthNum": 11,
-  "total": -163434.0,
+  "total": -164166.0,
   "fixedTotal": -51324.0,
-  "variableTotal": -112110.0,
+  "variableTotal": -112842.0,
   "categories": [
     {
       "category": "美容",
@@ -63,6 +63,13 @@
       "group": "variable"
     },
     {
+      "category": "學習",
+      "amount": -3887.0,
+      "icon": "📚",
+      "color": "#94A3B8",
+      "group": "variable"
+    },
+    {
       "category": "飲料",
       "amount": -3698.0,
       "icon": "🧋",
@@ -82,13 +89,6 @@
       "icon": "🏋️",
       "color": "#86EFAC",
       "group": "fixed"
-    },
-    {
-      "category": "學習",
-      "amount": -3155.0,
-      "icon": "📚",
-      "color": "#94A3B8",
-      "group": "variable"
     },
     {
       "category": "日常用品",
@@ -906,7 +906,7 @@
     },
     {
       "date": "2026-11-29",
-      "total": -590.0,
+      "total": -1322.0,
       "items": [
         {
           "date": "2026-11-29",
@@ -922,6 +922,14 @@
           "item": "Subway",
           "amount": -313.0,
           "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-29",
+          "category": "學習",
+          "item": "書×3",
+          "amount": -732.0,
+          "icon": "📚",
           "group": "variable"
         }
       ]
@@ -1614,6 +1622,14 @@
       "item": "Subway",
       "amount": -313.0,
       "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "學習",
+      "item": "書×3",
+      "amount": -732.0,
+      "icon": "📚",
       "group": "variable"
     }
   ]

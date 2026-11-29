@@ -2,9 +2,9 @@
   "month": "2026-11",
   "year": 2026,
   "monthNum": 11,
-  "total": -162844.0,
+  "total": -163434.0,
   "fixedTotal": -51324.0,
-  "variableTotal": -111520.0,
+  "variableTotal": -112110.0,
   "categories": [
     {
       "category": "美容",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -15112.0,
+      "amount": -15425.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -63,17 +63,17 @@
       "group": "variable"
     },
     {
+      "category": "飲料",
+      "amount": -3698.0,
+      "icon": "🧋",
+      "color": "#FB923C",
+      "group": "variable"
+    },
+    {
       "category": "購物",
       "amount": -3652.0,
       "icon": "🛍️",
       "color": "#F472B6",
-      "group": "variable"
-    },
-    {
-      "category": "飲料",
-      "amount": -3421.0,
-      "icon": "🧋",
-      "color": "#FB923C",
       "group": "variable"
     },
     {
@@ -903,6 +903,28 @@
           "group": "variable"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "total": -590.0,
+      "items": [
+        {
+          "date": "2026-11-29",
+          "category": "飲料",
+          "item": "路上",
+          "amount": -277.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-29",
+          "category": "餐點",
+          "item": "Subway",
+          "amount": -313.0,
+          "icon": "🍱",
+          "group": "variable"
+        }
+      ]
     }
   ],
   "transactions": [
@@ -1576,6 +1598,22 @@
       "item": "租車位（年租）",
       "amount": -24000.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "飲料",
+      "item": "路上",
+      "amount": -277.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-29",
+      "category": "餐點",
+      "item": "Subway",
+      "amount": -313.0,
+      "icon": "🍱",
       "group": "variable"
     }
   ]

@@ -2,9 +2,9 @@
   "month": "2026-11",
   "year": 2026,
   "monthNum": 11,
-  "total": -164759.0,
+  "total": -167182.0,
   "fixedTotal": -51324.0,
-  "variableTotal": -113435.0,
+  "variableTotal": -115858.0,
   "categories": [
     {
       "category": "美容",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -15803.0,
+      "amount": -18146.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -71,7 +71,7 @@
     },
     {
       "category": "飲料",
-      "amount": -3698.0,
+      "amount": -3778.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -936,7 +936,7 @@
     },
     {
       "date": "2026-11-30",
-      "total": -593.0,
+      "total": -3016.0,
       "items": [
         {
           "date": "2026-11-30",
@@ -952,6 +952,22 @@
           "item": "汽車過戶（轉移）費",
           "amount": -215.0,
           "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-30",
+          "category": "餐點",
+          "item": "Calm Calm(餐廳)",
+          "amount": -2343.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-11-30",
+          "category": "飲料",
+          "item": "大茗",
+          "amount": -80.0,
+          "icon": "🧋",
           "group": "variable"
         }
       ]
@@ -1668,6 +1684,22 @@
       "item": "汽車過戶（轉移）費",
       "amount": -215.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "餐點",
+      "item": "Calm Calm(餐廳)",
+      "amount": -2343.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-11-30",
+      "category": "飲料",
+      "item": "大茗",
+      "amount": -80.0,
+      "icon": "🧋",
       "group": "variable"
     }
   ]

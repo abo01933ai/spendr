@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -41996.0,
+  "total": -43108.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -12502.0,
+  "variableTotal": -13614.0,
   "categories": [
     {
       "category": "財務",
@@ -42,6 +42,13 @@
       "group": "variable"
     },
     {
+      "category": "服飾",
+      "amount": -1112.0,
+      "icon": "👕",
+      "color": "#F472B6",
+      "group": "variable"
+    },
+    {
       "category": "運動",
       "amount": -888.0,
       "icon": "🏋️",
@@ -52,7 +59,7 @@
   "days": [
     {
       "date": "2026-12-01",
-      "total": -1979.0,
+      "total": -3091.0,
       "items": [
         {
           "date": "2026-12-01",
@@ -68,6 +75,14 @@
           "item": "Jimny CarPlay 無線接收器",
           "amount": -499.0,
           "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-01",
+          "category": "服飾",
+          "item": "Beams T-shirt",
+          "amount": -1112.0,
+          "icon": "👕",
           "group": "variable"
         }
       ]
@@ -182,6 +197,14 @@
       "item": "Jimny CarPlay 無線接收器",
       "amount": -499.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "服飾",
+      "item": "Beams T-shirt",
+      "amount": -1112.0,
+      "icon": "👕",
       "group": "variable"
     },
     {

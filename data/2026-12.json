@@ -3,12 +3,12 @@
   "year": 2026,
   "monthNum": 12,
   "total": -41996.0,
-  "fixedTotal": -38794.0,
-  "variableTotal": -3202.0,
+  "fixedTotal": -29494.0,
+  "variableTotal": -12502.0,
   "categories": [
     {
       "category": "財務",
-      "amount": -22384.0,
+      "amount": -13084.0,
       "icon": "💳",
       "color": "#7C83FD",
       "group": "fixed"
@@ -21,18 +21,18 @@
       "group": "fixed"
     },
     {
+      "category": "交通",
+      "amount": -11279.0,
+      "icon": "🚗",
+      "color": "#38BDF8",
+      "group": "variable"
+    },
+    {
       "category": "訂閱",
       "amount": -3899.0,
       "icon": "📱",
       "color": "#94e1df",
       "group": "fixed"
-    },
-    {
-      "category": "交通",
-      "amount": -1979.0,
-      "icon": "🚗",
-      "color": "#38BDF8",
-      "group": "variable"
     },
     {
       "category": "旅遊",
@@ -144,11 +144,11 @@
         },
         {
           "date": "2026-12-20",
-          "category": "財務",
+          "category": "交通",
           "item": "車貸",
           "amount": -9300.0,
-          "icon": "💳",
-          "group": "fixed"
+          "icon": "🚗",
+          "group": "variable"
         }
       ]
     },
@@ -234,11 +234,11 @@
     },
     {
       "date": "2026-12-20",
-      "category": "財務",
+      "category": "交通",
       "item": "車貸",
       "amount": -9300.0,
-      "icon": "💳",
-      "group": "fixed"
+      "icon": "🚗",
+      "group": "variable"
     },
     {
       "date": "2026-12-25",

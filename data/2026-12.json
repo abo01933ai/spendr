@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -40017.0,
+  "total": -41996.0,
   "fixedTotal": -38794.0,
-  "variableTotal": -1223.0,
+  "variableTotal": -3202.0,
   "categories": [
     {
       "category": "財務",
@@ -28,6 +28,13 @@
       "group": "fixed"
     },
     {
+      "category": "交通",
+      "amount": -1979.0,
+      "icon": "🚗",
+      "color": "#38BDF8",
+      "group": "variable"
+    },
+    {
       "category": "旅遊",
       "amount": -1223.0,
       "icon": "✈️",
@@ -43,6 +50,28 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "total": -1979.0,
+      "items": [
+        {
+          "date": "2026-12-01",
+          "category": "交通",
+          "item": "Jimny 扶手",
+          "amount": -1480.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-01",
+          "category": "交通",
+          "item": "Jimny CarPlay 無線接收器",
+          "amount": -499.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "total": -888.0,
@@ -139,6 +168,22 @@
     }
   ],
   "transactions": [
+    {
+      "date": "2026-12-01",
+      "category": "交通",
+      "item": "Jimny 扶手",
+      "amount": -1480.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-01",
+      "category": "交通",
+      "item": "Jimny CarPlay 無線接收器",
+      "amount": -499.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
     {
       "date": "2026-12-10",
       "category": "運動",

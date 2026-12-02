@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -66793.0,
+  "total": -67624.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -37299.0,
+  "variableTotal": -38130.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -34964.0,
+      "amount": -35795.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -89,13 +89,21 @@
     },
     {
       "date": "2026-12-02",
-      "total": -22895.0,
+      "total": -23726.0,
       "items": [
         {
           "date": "2026-12-02",
           "category": "交通",
           "item": "Jimny 汽車保險",
           "amount": -22895.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-02",
+          "category": "交通",
+          "item": "Jimny 加油",
+          "amount": -831.0,
           "icon": "🚗",
           "group": "variable"
         }
@@ -240,6 +248,14 @@
       "category": "交通",
       "item": "Jimny 汽車保險",
       "amount": -22895.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "交通",
+      "item": "Jimny 加油",
+      "amount": -831.0,
       "icon": "🚗",
       "group": "variable"
     },

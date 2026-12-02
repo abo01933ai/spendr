@@ -2,10 +2,17 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -43108.0,
+  "total": -66793.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -13614.0,
+  "variableTotal": -37299.0,
   "categories": [
+    {
+      "category": "交通",
+      "amount": -34964.0,
+      "icon": "🚗",
+      "color": "#38BDF8",
+      "group": "variable"
+    },
     {
       "category": "財務",
       "amount": -13084.0,
@@ -19,13 +26,6 @@
       "icon": "🏠",
       "color": "#60A5FA",
       "group": "fixed"
-    },
-    {
-      "category": "交通",
-      "amount": -11279.0,
-      "icon": "🚗",
-      "color": "#38BDF8",
-      "group": "variable"
     },
     {
       "category": "訂閱",
@@ -83,6 +83,34 @@
           "item": "Beams T-shirt",
           "amount": -1112.0,
           "icon": "👕",
+          "group": "variable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "total": -22895.0,
+      "items": [
+        {
+          "date": "2026-12-02",
+          "category": "交通",
+          "item": "Jimny 汽車保險",
+          "amount": -22895.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "total": -790.0,
+      "items": [
+        {
+          "date": "2026-12-05",
+          "category": "交通",
+          "item": "高鐵台中左營",
+          "amount": -790.0,
+          "icon": "🚗",
           "group": "variable"
         }
       ]
@@ -205,6 +233,22 @@
       "item": "Beams T-shirt",
       "amount": -1112.0,
       "icon": "👕",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-02",
+      "category": "交通",
+      "item": "Jimny 汽車保險",
+      "amount": -22895.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "交通",
+      "item": "高鐵台中左營",
+      "amount": -790.0,
+      "icon": "🚗",
       "group": "variable"
     },
     {

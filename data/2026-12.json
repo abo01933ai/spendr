@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -67624.0,
+  "total": -68079.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -38130.0,
+  "variableTotal": -38585.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -35795.0,
+      "amount": -35825.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -54,6 +54,13 @@
       "icon": "🏋️",
       "color": "#86EFAC",
       "group": "fixed"
+    },
+    {
+      "category": "咖啡",
+      "amount": -425.0,
+      "icon": "💸",
+      "color": "#94A3B8",
+      "group": "variable"
     }
   ],
   "days": [
@@ -104,6 +111,28 @@
           "category": "交通",
           "item": "Jimny 加油",
           "amount": -831.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "total": -455.0,
+      "items": [
+        {
+          "date": "2026-12-03",
+          "category": "咖啡",
+          "item": "cama",
+          "amount": -425.0,
+          "icon": "💸",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-03",
+          "category": "交通",
+          "item": "停車費",
+          "amount": -30.0,
           "icon": "🚗",
           "group": "variable"
         }
@@ -256,6 +285,22 @@
       "category": "交通",
       "item": "Jimny 加油",
       "amount": -831.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "咖啡",
+      "item": "cama",
+      "amount": -425.0,
+      "icon": "💸",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "交通",
+      "item": "停車費",
+      "amount": -30.0,
       "icon": "🚗",
       "group": "variable"
     },

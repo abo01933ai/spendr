@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -68288.0,
+  "total": -69406.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -38794.0,
+  "variableTotal": -39912.0,
   "categories": [
     {
       "category": "交通",
@@ -39,6 +39,13 @@
       "amount": -1223.0,
       "icon": "✈️",
       "color": "#34D399",
+      "group": "variable"
+    },
+    {
+      "category": "日常用品",
+      "amount": -1118.0,
+      "icon": "📦",
+      "color": "#94A3B8",
       "group": "variable"
     },
     {
@@ -147,7 +154,7 @@
     },
     {
       "date": "2026-12-04",
-      "total": -209.0,
+      "total": -1327.0,
       "items": [
         {
           "date": "2026-12-04",
@@ -155,6 +162,14 @@
           "item": "7-11",
           "amount": -209.0,
           "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-04",
+          "category": "日常用品",
+          "item": "衛生紙",
+          "amount": -1118.0,
+          "icon": "📦",
           "group": "variable"
         }
       ]
@@ -331,6 +346,14 @@
       "item": "7-11",
       "amount": -209.0,
       "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "日常用品",
+      "item": "衛生紙",
+      "amount": -1118.0,
+      "icon": "📦",
       "group": "variable"
     },
     {

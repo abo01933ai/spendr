@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -69406.0,
+  "total": -74530.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -39912.0,
+  "variableTotal": -45036.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -35825.0,
+      "amount": -35895.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -26,6 +26,13 @@
       "icon": "🏠",
       "color": "#60A5FA",
       "group": "fixed"
+    },
+    {
+      "category": "餐點",
+      "amount": -5203.0,
+      "icon": "🍱",
+      "color": "#F87171",
+      "group": "variable"
     },
     {
       "category": "訂閱",
@@ -70,10 +77,10 @@
       "group": "variable"
     },
     {
-      "category": "餐點",
-      "amount": -209.0,
-      "icon": "🍱",
-      "color": "#F87171",
+      "category": "飲料",
+      "amount": -60.0,
+      "icon": "🧋",
+      "color": "#FB923C",
       "group": "variable"
     }
   ],
@@ -154,7 +161,7 @@
     },
     {
       "date": "2026-12-04",
-      "total": -1327.0,
+      "total": -6451.0,
       "items": [
         {
           "date": "2026-12-04",
@@ -170,6 +177,30 @@
           "item": "衛生紙",
           "amount": -1118.0,
           "icon": "📦",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-04",
+          "category": "餐點",
+          "item": "trois三一（餐廳）",
+          "amount": -4994.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-04",
+          "category": "交通",
+          "item": "停車費",
+          "amount": -70.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-04",
+          "category": "飲料",
+          "item": "清心",
+          "amount": -60.0,
+          "icon": "🧋",
           "group": "variable"
         }
       ]
@@ -354,6 +385,30 @@
       "item": "衛生紙",
       "amount": -1118.0,
       "icon": "📦",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "餐點",
+      "item": "trois三一（餐廳）",
+      "amount": -4994.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "交通",
+      "item": "停車費",
+      "amount": -70.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "飲料",
+      "item": "清心",
+      "amount": -60.0,
+      "icon": "🧋",
       "group": "variable"
     },
     {

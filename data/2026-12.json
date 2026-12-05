@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -74530.0,
+  "total": -75008.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -45036.0,
+  "variableTotal": -45514.0,
   "categories": [
     {
       "category": "交通",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -5203.0,
+      "amount": -5393.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -71,14 +71,14 @@
     },
     {
       "category": "咖啡",
-      "amount": -425.0,
+      "amount": -664.0,
       "icon": "💸",
       "color": "#94A3B8",
       "group": "variable"
     },
     {
       "category": "飲料",
-      "amount": -60.0,
+      "amount": -109.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -207,7 +207,7 @@
     },
     {
       "date": "2026-12-05",
-      "total": -790.0,
+      "total": -1268.0,
       "items": [
         {
           "date": "2026-12-05",
@@ -215,6 +215,38 @@
           "item": "高鐵台中左營",
           "amount": -790.0,
           "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-05",
+          "category": "咖啡",
+          "item": "ray coffee",
+          "amount": -200.0,
+          "icon": "💸",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-05",
+          "category": "咖啡",
+          "item": "罐裝咖啡",
+          "amount": -39.0,
+          "icon": "💸",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-05",
+          "category": "飲料",
+          "item": "水",
+          "amount": -49.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-05",
+          "category": "餐點",
+          "item": "鹹酥雞",
+          "amount": -190.0,
+          "icon": "🍱",
           "group": "variable"
         }
       ]
@@ -417,6 +449,38 @@
       "item": "高鐵台中左營",
       "amount": -790.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "咖啡",
+      "item": "ray coffee",
+      "amount": -200.0,
+      "icon": "💸",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "咖啡",
+      "item": "罐裝咖啡",
+      "amount": -39.0,
+      "icon": "💸",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "飲料",
+      "item": "水",
+      "amount": -49.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "餐點",
+      "item": "鹹酥雞",
+      "amount": -190.0,
+      "icon": "🍱",
       "group": "variable"
     },
     {

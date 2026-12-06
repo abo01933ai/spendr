@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -76373.0,
+  "total": -80628.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -46879.0,
+  "variableTotal": -51134.0,
   "categories": [
     {
       "category": "交通",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -5393.0,
+      "amount": -7098.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -40,6 +40,13 @@
       "icon": "📱",
       "color": "#94e1df",
       "group": "fixed"
+    },
+    {
+      "category": "購物",
+      "amount": -2200.0,
+      "icon": "🛍️",
+      "color": "#F472B6",
+      "group": "variable"
     },
     {
       "category": "旅遊",
@@ -63,6 +70,13 @@
       "group": "variable"
     },
     {
+      "category": "娛樂",
+      "amount": -900.0,
+      "icon": "🎮",
+      "color": "#A78BFA",
+      "group": "variable"
+    },
+    {
       "category": "運動",
       "amount": -888.0,
       "icon": "🏋️",
@@ -77,15 +91,8 @@
       "group": "variable"
     },
     {
-      "category": "娛樂",
-      "amount": -600.0,
-      "icon": "🎮",
-      "color": "#A78BFA",
-      "group": "variable"
-    },
-    {
       "category": "飲料",
-      "amount": -109.0,
+      "amount": -159.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -260,7 +267,7 @@
     },
     {
       "date": "2026-12-06",
-      "total": -1365.0,
+      "total": -5620.0,
       "items": [
         {
           "date": "2026-12-06",
@@ -275,6 +282,46 @@
           "category": "娛樂",
           "item": "蜜柑扭蛋",
           "amount": -600.0,
+          "icon": "🎮",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "餐點",
+          "item": "勝博殿",
+          "amount": -1520.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "購物",
+          "item": "無印良品層架",
+          "amount": -2200.0,
+          "icon": "🛍️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "餐點",
+          "item": "麵包",
+          "amount": -185.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "飲料",
+          "item": "bobo tea",
+          "amount": -50.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "娛樂",
+          "item": "寶可夢盲盒",
+          "amount": -300.0,
           "icon": "🎮",
           "group": "variable"
         }
@@ -525,6 +572,46 @@
       "category": "娛樂",
       "item": "蜜柑扭蛋",
       "amount": -600.0,
+      "icon": "🎮",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "餐點",
+      "item": "勝博殿",
+      "amount": -1520.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "購物",
+      "item": "無印良品層架",
+      "amount": -2200.0,
+      "icon": "🛍️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "餐點",
+      "item": "麵包",
+      "amount": -185.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "飲料",
+      "item": "bobo tea",
+      "amount": -50.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "娛樂",
+      "item": "寶可夢盲盒",
+      "amount": -300.0,
       "icon": "🎮",
       "group": "variable"
     },

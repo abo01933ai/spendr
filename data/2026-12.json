@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -75008.0,
+  "total": -76373.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -45514.0,
+  "variableTotal": -46879.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -35895.0,
+      "amount": -36660.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -74,6 +74,13 @@
       "amount": -664.0,
       "icon": "💸",
       "color": "#94A3B8",
+      "group": "variable"
+    },
+    {
+      "category": "娛樂",
+      "amount": -600.0,
+      "icon": "🎮",
+      "color": "#A78BFA",
       "group": "variable"
     },
     {
@@ -247,6 +254,28 @@
           "item": "鹹酥雞",
           "amount": -190.0,
           "icon": "🍱",
+          "group": "variable"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "total": -1365.0,
+      "items": [
+        {
+          "date": "2026-12-06",
+          "category": "交通",
+          "item": "高鐵左營台中",
+          "amount": -765.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-06",
+          "category": "娛樂",
+          "item": "蜜柑扭蛋",
+          "amount": -600.0,
+          "icon": "🎮",
           "group": "variable"
         }
       ]
@@ -481,6 +510,22 @@
       "item": "鹹酥雞",
       "amount": -190.0,
       "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "交通",
+      "item": "高鐵左營台中",
+      "amount": -765.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-06",
+      "category": "娛樂",
+      "item": "蜜柑扭蛋",
+      "amount": -600.0,
+      "icon": "🎮",
       "group": "variable"
     },
     {

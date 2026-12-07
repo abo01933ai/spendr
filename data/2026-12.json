@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -80628.0,
+  "total": -81128.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -51134.0,
+  "variableTotal": -51634.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -36660.0,
+      "amount": -37160.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -328,6 +328,20 @@
       ]
     },
     {
+      "date": "2026-12-07",
+      "total": -500.0,
+      "items": [
+        {
+          "date": "2026-12-07",
+          "category": "交通",
+          "item": "Jimny 調整尾門裝飾",
+          "amount": -500.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "total": -888.0,
       "items": [
@@ -613,6 +627,14 @@
       "item": "寶可夢盲盒",
       "amount": -300.0,
       "icon": "🎮",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-07",
+      "category": "交通",
+      "item": "Jimny 調整尾門裝飾",
+      "amount": -500.0,
+      "icon": "🚗",
       "group": "variable"
     },
     {

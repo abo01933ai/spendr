@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -81128.0,
+  "total": -93311.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -51634.0,
+  "variableTotal": -63817.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -37160.0,
+      "amount": -49343.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -342,6 +342,20 @@
       ]
     },
     {
+      "date": "2026-12-09",
+      "total": -12183.0,
+      "items": [
+        {
+          "date": "2026-12-09",
+          "category": "交通",
+          "item": "Jimny 保養",
+          "amount": -12183.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "total": -888.0,
       "items": [
@@ -634,6 +648,14 @@
       "category": "交通",
       "item": "Jimny 調整尾門裝飾",
       "amount": -500.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-09",
+      "category": "交通",
+      "item": "Jimny 保養",
+      "amount": -12183.0,
       "icon": "🚗",
       "group": "variable"
     },

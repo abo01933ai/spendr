@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -94615.0,
+  "total": -95217.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -65121.0,
+  "variableTotal": -65723.0,
   "categories": [
     {
       "category": "交通",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -7098.0,
+      "amount": -7700.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -357,7 +357,7 @@
     },
     {
       "date": "2026-12-10",
-      "total": -2192.0,
+      "total": -2794.0,
       "items": [
         {
           "date": "2026-12-10",
@@ -381,6 +381,22 @@
           "item": "韓國旅平險",
           "amount": -1204.0,
           "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-10",
+          "category": "餐點",
+          "item": "白妞鹽酥雞",
+          "amount": -384.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-10",
+          "category": "餐點",
+          "item": "烏弄",
+          "amount": -218.0,
+          "icon": "🍱",
           "group": "variable"
         }
       ]
@@ -697,6 +713,22 @@
       "item": "韓國旅平險",
       "amount": -1204.0,
       "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "餐點",
+      "item": "白妞鹽酥雞",
+      "amount": -384.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "餐點",
+      "item": "烏弄",
+      "amount": -218.0,
+      "icon": "🍱",
       "group": "variable"
     },
     {

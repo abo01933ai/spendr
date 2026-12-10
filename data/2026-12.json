@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -93311.0,
+  "total": -94615.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -63817.0,
+  "variableTotal": -65121.0,
   "categories": [
     {
       "category": "交通",
@@ -42,17 +42,17 @@
       "group": "fixed"
     },
     {
+      "category": "旅遊",
+      "amount": -2527.0,
+      "icon": "✈️",
+      "color": "#34D399",
+      "group": "variable"
+    },
+    {
       "category": "購物",
       "amount": -2200.0,
       "icon": "🛍️",
       "color": "#F472B6",
-      "group": "variable"
-    },
-    {
-      "category": "旅遊",
-      "amount": -1223.0,
-      "icon": "✈️",
-      "color": "#34D399",
       "group": "variable"
     },
     {
@@ -357,7 +357,7 @@
     },
     {
       "date": "2026-12-10",
-      "total": -888.0,
+      "total": -2192.0,
       "items": [
         {
           "date": "2026-12-10",
@@ -366,6 +366,22 @@
           "amount": -888.0,
           "icon": "🏋️",
           "group": "fixed"
+        },
+        {
+          "date": "2026-12-10",
+          "category": "旅遊",
+          "item": "韓國esim",
+          "amount": -100.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-10",
+          "category": "旅遊",
+          "item": "韓國旅平險",
+          "amount": -1204.0,
+          "icon": "✈️",
+          "group": "variable"
         }
       ]
     },
@@ -666,6 +682,22 @@
       "amount": -888.0,
       "icon": "🏋️",
       "group": "fixed"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "旅遊",
+      "item": "韓國esim",
+      "amount": -100.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-10",
+      "category": "旅遊",
+      "item": "韓國旅平險",
+      "amount": -1204.0,
+      "icon": "✈️",
+      "group": "variable"
     },
     {
       "date": "2026-12-12",

@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -95782.0,
+  "total": -104793.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -66288.0,
+  "variableTotal": -75299.0,
   "categories": [
     {
       "category": "交通",
@@ -19,6 +19,13 @@
       "icon": "💳",
       "color": "#7C83FD",
       "group": "fixed"
+    },
+    {
+      "category": "旅遊",
+      "amount": -12103.0,
+      "icon": "✈️",
+      "color": "#34D399",
+      "group": "variable"
     },
     {
       "category": "住",
@@ -40,13 +47,6 @@
       "icon": "📱",
       "color": "#94e1df",
       "group": "fixed"
-    },
-    {
-      "category": "旅遊",
-      "amount": -3092.0,
-      "icon": "✈️",
-      "color": "#34D399",
-      "group": "variable"
     },
     {
       "category": "購物",
@@ -403,7 +403,7 @@
     },
     {
       "date": "2026-12-11",
-      "total": -565.0,
+      "total": -9576.0,
       "items": [
         {
           "date": "2026-12-11",
@@ -418,6 +418,54 @@
           "category": "旅遊",
           "item": "pik 蛋撻（3,300 KRW）",
           "amount": -82.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "拍貼（5,000 KRW）",
+          "amount": -125.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "章魚蝦子肥腸辣拌鍋（28,000 KRW）",
+          "amount": -698.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "Object 玩具（52,000 KRW）",
+          "amount": -1296.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "草莓麻糬（4,500 KRW）",
+          "amount": -112.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "麵包超人商店 玩具（57,400 KRW）",
+          "amount": -1430.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "Mark Gonzales 衣服（214,700 KRW）",
+          "amount": -5350.0,
           "icon": "✈️",
           "group": "variable"
         }
@@ -766,6 +814,54 @@
       "category": "旅遊",
       "item": "pik 蛋撻（3,300 KRW）",
       "amount": -82.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "拍貼（5,000 KRW）",
+      "amount": -125.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "章魚蝦子肥腸辣拌鍋（28,000 KRW）",
+      "amount": -698.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "Object 玩具（52,000 KRW）",
+      "amount": -1296.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "草莓麻糬（4,500 KRW）",
+      "amount": -112.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "麵包超人商店 玩具（57,400 KRW）",
+      "amount": -1430.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "Mark Gonzales 衣服（214,700 KRW）",
+      "amount": -5350.0,
       "icon": "✈️",
       "group": "variable"
     },

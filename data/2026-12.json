@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -95217.0,
+  "total": -95782.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -65723.0,
+  "variableTotal": -66288.0,
   "categories": [
     {
       "category": "交通",
@@ -43,7 +43,7 @@
     },
     {
       "category": "旅遊",
-      "amount": -2527.0,
+      "amount": -3092.0,
       "icon": "✈️",
       "color": "#34D399",
       "group": "variable"
@@ -402,6 +402,28 @@
       ]
     },
     {
+      "date": "2026-12-11",
+      "total": -565.0,
+      "items": [
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "la feuille 麵包（19,400 KRW）",
+          "amount": -483.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "pik 蛋撻（3,300 KRW）",
+          "amount": -82.0,
+          "icon": "✈️",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "total": -1223.0,
       "items": [
@@ -729,6 +751,22 @@
       "item": "烏弄",
       "amount": -218.0,
       "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "la feuille 麵包（19,400 KRW）",
+      "amount": -483.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "pik 蛋撻（3,300 KRW）",
+      "amount": -82.0,
+      "icon": "✈️",
       "group": "variable"
     },
     {

@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -104793.0,
+  "total": -106238.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -75299.0,
+  "variableTotal": -76744.0,
   "categories": [
     {
       "category": "交通",
@@ -14,18 +14,18 @@
       "group": "variable"
     },
     {
+      "category": "旅遊",
+      "amount": -13548.0,
+      "icon": "✈️",
+      "color": "#34D399",
+      "group": "variable"
+    },
+    {
       "category": "財務",
       "amount": -13084.0,
       "icon": "💳",
       "color": "#7C83FD",
       "group": "fixed"
-    },
-    {
-      "category": "旅遊",
-      "amount": -12103.0,
-      "icon": "✈️",
-      "color": "#34D399",
-      "group": "variable"
     },
     {
       "category": "住",
@@ -403,7 +403,7 @@
     },
     {
       "date": "2026-12-11",
-      "total": -9576.0,
+      "total": -11021.0,
       "items": [
         {
           "date": "2026-12-11",
@@ -466,6 +466,14 @@
           "category": "旅遊",
           "item": "Mark Gonzales 衣服（214,700 KRW）",
           "amount": -5350.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "溫情燒鳥（58,000 KRW）",
+          "amount": -1445.0,
           "icon": "✈️",
           "group": "variable"
         }
@@ -862,6 +870,14 @@
       "category": "旅遊",
       "item": "Mark Gonzales 衣服（214,700 KRW）",
       "amount": -5350.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "溫情燒鳥（58,000 KRW）",
+      "amount": -1445.0,
       "icon": "✈️",
       "group": "variable"
     },

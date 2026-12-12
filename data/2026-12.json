@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -106238.0,
+  "total": -112104.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -76744.0,
+  "variableTotal": -82610.0,
   "categories": [
     {
       "category": "交通",
@@ -15,7 +15,7 @@
     },
     {
       "category": "旅遊",
-      "amount": -13548.0,
+      "amount": -19414.0,
       "icon": "✈️",
       "color": "#34D399",
       "group": "variable"
@@ -481,13 +481,69 @@
     },
     {
       "date": "2026-12-12",
-      "total": -1223.0,
+      "total": -7089.0,
       "items": [
         {
           "date": "2026-12-12",
           "category": "旅遊",
           "item": "膠囊列車",
           "amount": -1223.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "貓咪藥盒（4,000 KRW）",
+          "amount": -100.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "Strut Coffee（36,200 KRW）",
+          "amount": -903.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "膠囊列車紀念照（25,000 KRW）",
+          "amount": -624.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "豬肉湯飯（37,000 KRW）",
+          "amount": -923.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "pik 蛋撻（12,100 KRW）",
+          "amount": -302.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "83 燒肉（61,000 KRW）",
+          "amount": -1522.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-12",
+          "category": "旅遊",
+          "item": "Olive Young（59,800 KRW）",
+          "amount": -1492.0,
           "icon": "✈️",
           "group": "variable"
         }
@@ -886,6 +942,62 @@
       "category": "旅遊",
       "item": "膠囊列車",
       "amount": -1223.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "貓咪藥盒（4,000 KRW）",
+      "amount": -100.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "Strut Coffee（36,200 KRW）",
+      "amount": -903.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "膠囊列車紀念照（25,000 KRW）",
+      "amount": -624.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "豬肉湯飯（37,000 KRW）",
+      "amount": -923.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "pik 蛋撻（12,100 KRW）",
+      "amount": -302.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "83 燒肉（61,000 KRW）",
+      "amount": -1522.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-12",
+      "category": "旅遊",
+      "item": "Olive Young（59,800 KRW）",
+      "amount": -1492.0,
       "icon": "✈️",
       "group": "variable"
     },

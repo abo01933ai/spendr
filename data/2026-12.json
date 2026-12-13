@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -112104.0,
+  "total": -115934.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -82610.0,
+  "variableTotal": -86440.0,
   "categories": [
     {
       "category": "交通",
@@ -15,7 +15,7 @@
     },
     {
       "category": "旅遊",
-      "amount": -19414.0,
+      "amount": -23244.0,
       "icon": "✈️",
       "color": "#34D399",
       "group": "variable"
@@ -550,6 +550,60 @@
       ]
     },
     {
+      "date": "2026-12-13",
+      "total": -3830.0,
+      "items": [
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "豚笑豬排（32,000 KRW）",
+          "amount": -798.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "Olive Young（38,500 KRW）",
+          "amount": -961.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "Momos Coffee（24,000 KRW）",
+          "amount": -599.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "Airi Coffee（20,500 KRW）",
+          "amount": -512.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "機場韓食（34,000 KRW）",
+          "amount": -848.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-13",
+          "category": "旅遊",
+          "item": "貓咪扭蛋（4,500 KRW）",
+          "amount": -112.0,
+          "icon": "✈️",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "total": -3899.0,
       "items": [
@@ -998,6 +1052,54 @@
       "category": "旅遊",
       "item": "Olive Young（59,800 KRW）",
       "amount": -1492.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "豚笑豬排（32,000 KRW）",
+      "amount": -798.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "Olive Young（38,500 KRW）",
+      "amount": -961.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "Momos Coffee（24,000 KRW）",
+      "amount": -599.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "Airi Coffee（20,500 KRW）",
+      "amount": -512.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "機場韓食（34,000 KRW）",
+      "amount": -848.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-13",
+      "category": "旅遊",
+      "item": "貓咪扭蛋（4,500 KRW）",
+      "amount": -112.0,
       "icon": "✈️",
       "group": "variable"
     },

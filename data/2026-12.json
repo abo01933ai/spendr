@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -115934.0,
+  "total": -116948.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -86440.0,
+  "variableTotal": -87454.0,
   "categories": [
     {
       "category": "交通",
@@ -67,6 +67,13 @@
       "amount": -1112.0,
       "icon": "👕",
       "color": "#F472B6",
+      "group": "variable"
+    },
+    {
+      "category": "學習",
+      "amount": -1014.0,
+      "icon": "📚",
+      "color": "#94A3B8",
       "group": "variable"
     },
     {
@@ -604,6 +611,20 @@
       ]
     },
     {
+      "date": "2026-12-14",
+      "total": -1014.0,
+      "items": [
+        {
+          "date": "2026-12-14",
+          "category": "學習",
+          "item": "書×3",
+          "amount": -1014.0,
+          "icon": "📚",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "total": -3899.0,
       "items": [
@@ -1101,6 +1122,14 @@
       "item": "貓咪扭蛋（4,500 KRW）",
       "amount": -112.0,
       "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "學習",
+      "item": "書×3",
+      "amount": -1014.0,
+      "icon": "📚",
       "group": "variable"
     },
     {

@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -117524.0,
+  "total": -117554.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -88030.0,
+  "variableTotal": -88060.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -49343.0,
+      "amount": -49373.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -612,7 +612,7 @@
     },
     {
       "date": "2026-12-14",
-      "total": -1590.0,
+      "total": -1620.0,
       "items": [
         {
           "date": "2026-12-14",
@@ -636,6 +636,14 @@
           "item": "烏弄",
           "amount": -216.0,
           "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-14",
+          "category": "交通",
+          "item": "停車",
+          "amount": -30.0,
+          "icon": "🚗",
           "group": "variable"
         }
       ]
@@ -1162,6 +1170,14 @@
       "item": "烏弄",
       "amount": -216.0,
       "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "交通",
+      "item": "停車",
+      "amount": -30.0,
+      "icon": "🚗",
       "group": "variable"
     },
     {

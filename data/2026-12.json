@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -116948.0,
+  "total": -117524.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -87454.0,
+  "variableTotal": -88030.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -7700.0,
+      "amount": -8060.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -99,7 +99,7 @@
     },
     {
       "category": "飲料",
-      "amount": -159.0,
+      "amount": -375.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -612,7 +612,7 @@
     },
     {
       "date": "2026-12-14",
-      "total": -1014.0,
+      "total": -1590.0,
       "items": [
         {
           "date": "2026-12-14",
@@ -620,6 +620,22 @@
           "item": "書×3",
           "amount": -1014.0,
           "icon": "📚",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-14",
+          "category": "餐點",
+          "item": "三隻傻雞",
+          "amount": -360.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-14",
+          "category": "飲料",
+          "item": "烏弄",
+          "amount": -216.0,
+          "icon": "🧋",
           "group": "variable"
         }
       ]
@@ -1130,6 +1146,22 @@
       "item": "書×3",
       "amount": -1014.0,
       "icon": "📚",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "餐點",
+      "item": "三隻傻雞",
+      "amount": -360.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-14",
+      "category": "飲料",
+      "item": "烏弄",
+      "amount": -216.0,
+      "icon": "🧋",
       "group": "variable"
     },
     {

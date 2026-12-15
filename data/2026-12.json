@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -117554.0,
+  "total": -127554.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -88060.0,
+  "variableTotal": -98060.0,
   "categories": [
     {
       "category": "交通",
@@ -15,7 +15,7 @@
     },
     {
       "category": "旅遊",
-      "amount": -23244.0,
+      "amount": -33244.0,
       "icon": "✈️",
       "color": "#34D399",
       "group": "variable"
@@ -410,7 +410,7 @@
     },
     {
       "date": "2026-12-11",
-      "total": -11021.0,
+      "total": -21021.0,
       "items": [
         {
           "date": "2026-12-11",
@@ -481,6 +481,14 @@
           "category": "旅遊",
           "item": "溫情燒鳥（58,000 KRW）",
           "amount": -1445.0,
+          "icon": "✈️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-11",
+          "category": "旅遊",
+          "item": "韓國機票＋住宿",
+          "amount": -10000.0,
           "icon": "✈️",
           "group": "variable"
         }
@@ -1033,6 +1041,14 @@
       "category": "旅遊",
       "item": "溫情燒鳥（58,000 KRW）",
       "amount": -1445.0,
+      "icon": "✈️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-11",
+      "category": "旅遊",
+      "item": "韓國機票＋住宿",
+      "amount": -10000.0,
       "icon": "✈️",
       "group": "variable"
     },

@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -127554.0,
+  "total": -127716.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -98060.0,
+  "variableTotal": -98222.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -8060.0,
+      "amount": -8157.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -99,7 +99,7 @@
     },
     {
       "category": "飲料",
-      "amount": -375.0,
+      "amount": -440.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -658,7 +658,7 @@
     },
     {
       "date": "2026-12-15",
-      "total": -3899.0,
+      "total": -4061.0,
       "items": [
         {
           "date": "2026-12-15",
@@ -683,6 +683,22 @@
           "amount": -3000.0,
           "icon": "📱",
           "group": "fixed"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "餐點",
+          "item": "馥漫麵包",
+          "amount": -97.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-15",
+          "category": "飲料",
+          "item": "五十嵐",
+          "amount": -65.0,
+          "icon": "🧋",
+          "group": "variable"
         }
       ]
     },
@@ -1219,6 +1235,22 @@
       "amount": -3000.0,
       "icon": "📱",
       "group": "fixed"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "餐點",
+      "item": "馥漫麵包",
+      "amount": -97.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-15",
+      "category": "飲料",
+      "item": "五十嵐",
+      "amount": -65.0,
+      "icon": "🧋",
+      "group": "variable"
     },
     {
       "date": "2026-12-20",

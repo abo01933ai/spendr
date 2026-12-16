@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -127716.0,
+  "total": -127736.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -98222.0,
+  "variableTotal": -98242.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -49373.0,
+      "amount": -49393.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -703,6 +703,20 @@
       ]
     },
     {
+      "date": "2026-12-16",
+      "total": -20.0,
+      "items": [
+        {
+          "date": "2026-12-16",
+          "category": "交通",
+          "item": "停車",
+          "amount": -20.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "total": -22384.0,
       "items": [
@@ -1250,6 +1264,14 @@
       "item": "五十嵐",
       "amount": -65.0,
       "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-16",
+      "category": "交通",
+      "item": "停車",
+      "amount": -20.0,
+      "icon": "🚗",
       "group": "variable"
     },
     {

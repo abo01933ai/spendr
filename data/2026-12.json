@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -128758.0,
+  "total": -129743.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -99264.0,
+  "variableTotal": -100249.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -8331.0,
+      "amount": -9226.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -99,7 +99,7 @@
     },
     {
       "category": "飲料",
-      "amount": -440.0,
+      "amount": -530.0,
       "icon": "🧋",
       "color": "#FB923C",
       "group": "variable"
@@ -725,7 +725,7 @@
     },
     {
       "date": "2026-12-18",
-      "total": -1022.0,
+      "total": -2007.0,
       "items": [
         {
           "date": "2026-12-18",
@@ -757,6 +757,30 @@
           "item": "7-11",
           "amount": -99.0,
           "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "餐點",
+          "item": "壽司郎",
+          "amount": -805.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "餐點",
+          "item": "總站夜市",
+          "amount": -90.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "飲料",
+          "item": "麻古",
+          "amount": -90.0,
+          "icon": "🧋",
           "group": "variable"
         }
       ]
@@ -1349,6 +1373,30 @@
       "item": "7-11",
       "amount": -99.0,
       "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "餐點",
+      "item": "壽司郎",
+      "amount": -805.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "餐點",
+      "item": "總站夜市",
+      "amount": -90.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "飲料",
+      "item": "麻古",
+      "amount": -90.0,
+      "icon": "🧋",
       "group": "variable"
     },
     {

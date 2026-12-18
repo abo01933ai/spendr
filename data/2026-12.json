@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -127911.0,
+  "total": -128758.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -98417.0,
+  "variableTotal": -99264.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -8232.0,
+      "amount": -8331.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -50,7 +50,7 @@
     },
     {
       "category": "購物",
-      "amount": -2200.0,
+      "amount": -2948.0,
       "icon": "🛍️",
       "color": "#F472B6",
       "group": "variable"
@@ -725,7 +725,7 @@
     },
     {
       "date": "2026-12-18",
-      "total": -175.0,
+      "total": -1022.0,
       "items": [
         {
           "date": "2026-12-18",
@@ -740,6 +740,22 @@
           "category": "餐點",
           "item": "7-11",
           "amount": -75.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "購物",
+          "item": "招財貓擺飾",
+          "amount": -748.0,
+          "icon": "🛍️",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "餐點",
+          "item": "7-11",
+          "amount": -99.0,
           "icon": "🍱",
           "group": "variable"
         }
@@ -1316,6 +1332,22 @@
       "category": "餐點",
       "item": "7-11",
       "amount": -75.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "購物",
+      "item": "招財貓擺飾",
+      "amount": -748.0,
+      "icon": "🛍️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "餐點",
+      "item": "7-11",
+      "amount": -99.0,
       "icon": "🍱",
       "group": "variable"
     },

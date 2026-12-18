@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -127736.0,
+  "total": -127911.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -98242.0,
+  "variableTotal": -98417.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -8157.0,
+      "amount": -8232.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -102,6 +102,13 @@
       "amount": -440.0,
       "icon": "🧋",
       "color": "#FB923C",
+      "group": "variable"
+    },
+    {
+      "category": "醫療",
+      "amount": -100.0,
+      "icon": "🏥",
+      "color": "#4ADE80",
       "group": "variable"
     }
   ],
@@ -717,6 +724,28 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "total": -175.0,
+      "items": [
+        {
+          "date": "2026-12-18",
+          "category": "醫療",
+          "item": "看病",
+          "amount": -100.0,
+          "icon": "🏥",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-18",
+          "category": "餐點",
+          "item": "7-11",
+          "amount": -75.0,
+          "icon": "🍱",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "total": -22384.0,
       "items": [
@@ -1272,6 +1301,22 @@
       "item": "停車",
       "amount": -20.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "醫療",
+      "item": "看病",
+      "amount": -100.0,
+      "icon": "🏥",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-18",
+      "category": "餐點",
+      "item": "7-11",
+      "amount": -75.0,
+      "icon": "🍱",
       "group": "variable"
     },
     {

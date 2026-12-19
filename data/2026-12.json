@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -130542.0,
+  "total": -130772.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -101048.0,
+  "variableTotal": -101278.0,
   "categories": [
     {
       "category": "交通",
@@ -36,7 +36,7 @@
     },
     {
       "category": "餐點",
-      "amount": -10025.0,
+      "amount": -10255.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -787,7 +787,7 @@
     },
     {
       "date": "2026-12-19",
-      "total": -799.0,
+      "total": -1029.0,
       "items": [
         {
           "date": "2026-12-19",
@@ -802,6 +802,14 @@
           "category": "餐點",
           "item": "全家牛奶",
           "amount": -128.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-19",
+          "category": "餐點",
+          "item": "烤肉",
+          "amount": -230.0,
           "icon": "🍱",
           "group": "variable"
         }
@@ -1434,6 +1442,14 @@
       "category": "餐點",
       "item": "全家牛奶",
       "amount": -128.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-19",
+      "category": "餐點",
+      "item": "烤肉",
+      "amount": -230.0,
       "icon": "🍱",
       "group": "variable"
     },

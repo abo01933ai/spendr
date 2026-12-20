@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -130772.0,
+  "total": -134284.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -101278.0,
+  "variableTotal": -104790.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -49393.0,
+      "amount": -50313.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -28,18 +28,18 @@
       "group": "fixed"
     },
     {
+      "category": "餐點",
+      "amount": -11780.0,
+      "icon": "🍱",
+      "color": "#F87171",
+      "group": "variable"
+    },
+    {
       "category": "住",
       "amount": -11623.0,
       "icon": "🏠",
       "color": "#60A5FA",
       "group": "fixed"
-    },
-    {
-      "category": "餐點",
-      "amount": -10255.0,
-      "icon": "🍱",
-      "color": "#F87171",
-      "group": "variable"
     },
     {
       "category": "訂閱",
@@ -53,6 +53,13 @@
       "amount": -2948.0,
       "icon": "🛍️",
       "color": "#F472B6",
+      "group": "variable"
+    },
+    {
+      "category": "娛樂",
+      "amount": -1736.0,
+      "icon": "🎮",
+      "color": "#A78BFA",
       "group": "variable"
     },
     {
@@ -77,13 +84,6 @@
       "group": "variable"
     },
     {
-      "category": "娛樂",
-      "amount": -900.0,
-      "icon": "🎮",
-      "color": "#A78BFA",
-      "group": "variable"
-    },
-    {
       "category": "運動",
       "amount": -888.0,
       "icon": "🏋️",
@@ -91,17 +91,17 @@
       "group": "fixed"
     },
     {
+      "category": "飲料",
+      "amount": -761.0,
+      "icon": "🧋",
+      "color": "#FB923C",
+      "group": "variable"
+    },
+    {
       "category": "咖啡",
       "amount": -664.0,
       "icon": "💸",
       "color": "#94A3B8",
-      "group": "variable"
-    },
-    {
-      "category": "飲料",
-      "amount": -530.0,
-      "icon": "🧋",
-      "color": "#FB923C",
       "group": "variable"
     },
     {
@@ -817,7 +817,7 @@
     },
     {
       "date": "2026-12-20",
-      "total": -22384.0,
+      "total": -25896.0,
       "items": [
         {
           "date": "2026-12-20",
@@ -833,6 +833,46 @@
           "item": "車貸",
           "amount": -9300.0,
           "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "餐點",
+          "item": "東勢灌蛋餅",
+          "amount": -125.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "飲料",
+          "item": "嵩香",
+          "amount": -231.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "餐點",
+          "item": "鼎泰豐",
+          "amount": -1400.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "交通",
+          "item": "加油",
+          "amount": -920.0,
+          "icon": "🚗",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-20",
+          "category": "娛樂",
+          "item": "抱抱貓盲盒 ×2",
+          "amount": -836.0,
+          "icon": "🎮",
           "group": "variable"
         }
       ]
@@ -1467,6 +1507,46 @@
       "item": "車貸",
       "amount": -9300.0,
       "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "餐點",
+      "item": "東勢灌蛋餅",
+      "amount": -125.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "飲料",
+      "item": "嵩香",
+      "amount": -231.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "餐點",
+      "item": "鼎泰豐",
+      "amount": -1400.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "交通",
+      "item": "加油",
+      "amount": -920.0,
+      "icon": "🚗",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-20",
+      "category": "娛樂",
+      "item": "抱抱貓盲盒 ×2",
+      "amount": -836.0,
+      "icon": "🎮",
       "group": "variable"
     },
     {

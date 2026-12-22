@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -134862.0,
+  "total": -135640.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -105368.0,
+  "variableTotal": -106146.0,
   "categories": [
     {
       "category": "交通",
@@ -56,6 +56,13 @@
       "group": "variable"
     },
     {
+      "category": "學習",
+      "amount": -1792.0,
+      "icon": "📚",
+      "color": "#94A3B8",
+      "group": "variable"
+    },
+    {
       "category": "娛樂",
       "amount": -1736.0,
       "icon": "🎮",
@@ -74,13 +81,6 @@
       "amount": -1112.0,
       "icon": "👕",
       "color": "#F472B6",
-      "group": "variable"
-    },
-    {
-      "category": "學習",
-      "amount": -1014.0,
-      "icon": "📚",
-      "color": "#94A3B8",
       "group": "variable"
     },
     {
@@ -879,7 +879,7 @@
     },
     {
       "date": "2026-12-22",
-      "total": -578.0,
+      "total": -1356.0,
       "items": [
         {
           "date": "2026-12-22",
@@ -895,6 +895,14 @@
           "item": "路上",
           "amount": -194.0,
           "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "學習",
+          "item": "書×2",
+          "amount": -778.0,
+          "icon": "📚",
           "group": "variable"
         }
       ]
@@ -1585,6 +1593,14 @@
       "item": "路上",
       "amount": -194.0,
       "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "學習",
+      "item": "書×2",
+      "amount": -778.0,
+      "icon": "📚",
       "group": "variable"
     },
     {

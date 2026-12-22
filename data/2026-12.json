@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -134284.0,
+  "total": -134862.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -104790.0,
+  "variableTotal": -105368.0,
   "categories": [
     {
       "category": "交通",
@@ -29,7 +29,7 @@
     },
     {
       "category": "餐點",
-      "amount": -11780.0,
+      "amount": -12164.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -84,18 +84,18 @@
       "group": "variable"
     },
     {
+      "category": "飲料",
+      "amount": -955.0,
+      "icon": "🧋",
+      "color": "#FB923C",
+      "group": "variable"
+    },
+    {
       "category": "運動",
       "amount": -888.0,
       "icon": "🏋️",
       "color": "#86EFAC",
       "group": "fixed"
-    },
-    {
-      "category": "飲料",
-      "amount": -761.0,
-      "icon": "🧋",
-      "color": "#FB923C",
-      "group": "variable"
     },
     {
       "category": "咖啡",
@@ -878,6 +878,28 @@
       ]
     },
     {
+      "date": "2026-12-22",
+      "total": -578.0,
+      "items": [
+        {
+          "date": "2026-12-22",
+          "category": "餐點",
+          "item": "踢到鐵板燒",
+          "amount": -384.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-22",
+          "category": "飲料",
+          "item": "路上",
+          "amount": -194.0,
+          "icon": "🧋",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "total": -11623.0,
       "items": [
@@ -1547,6 +1569,22 @@
       "item": "抱抱貓盲盒 ×2",
       "amount": -836.0,
       "icon": "🎮",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "餐點",
+      "item": "踢到鐵板燒",
+      "amount": -384.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-22",
+      "category": "飲料",
+      "item": "路上",
+      "amount": -194.0,
+      "icon": "🧋",
       "group": "variable"
     },
     {

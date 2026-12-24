@@ -2,13 +2,13 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -135640.0,
+  "total": -135730.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -106146.0,
+  "variableTotal": -106236.0,
   "categories": [
     {
       "category": "交通",
-      "amount": -50313.0,
+      "amount": -50403.0,
       "icon": "🚗",
       "color": "#38BDF8",
       "group": "variable"
@@ -908,6 +908,20 @@
       ]
     },
     {
+      "date": "2026-12-24",
+      "total": -90.0,
+      "items": [
+        {
+          "date": "2026-12-24",
+          "category": "交通",
+          "item": "停車",
+          "amount": -90.0,
+          "icon": "🚗",
+          "group": "variable"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "total": -11623.0,
       "items": [
@@ -1601,6 +1615,14 @@
       "item": "書×2",
       "amount": -778.0,
       "icon": "📚",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-24",
+      "category": "交通",
+      "item": "停車",
+      "amount": -90.0,
+      "icon": "🚗",
       "group": "variable"
     },
     {

@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -135730.0,
+  "total": -140795.0,
   "fixedTotal": -29494.0,
-  "variableTotal": -106236.0,
+  "variableTotal": -111301.0,
   "categories": [
     {
       "category": "交通",
@@ -21,18 +21,18 @@
       "group": "variable"
     },
     {
+      "category": "餐點",
+      "amount": -15387.0,
+      "icon": "🍱",
+      "color": "#F87171",
+      "group": "variable"
+    },
+    {
       "category": "財務",
       "amount": -13084.0,
       "icon": "💳",
       "color": "#7C83FD",
       "group": "fixed"
-    },
-    {
-      "category": "餐點",
-      "amount": -12164.0,
-      "icon": "🍱",
-      "color": "#F87171",
-      "group": "variable"
     },
     {
       "category": "住",
@@ -42,6 +42,13 @@
       "group": "fixed"
     },
     {
+      "category": "購物",
+      "amount": -3948.0,
+      "icon": "🛍️",
+      "color": "#F472B6",
+      "group": "variable"
+    },
+    {
       "category": "訂閱",
       "amount": -3899.0,
       "icon": "📱",
@@ -49,10 +56,10 @@
       "group": "fixed"
     },
     {
-      "category": "購物",
-      "amount": -2948.0,
-      "icon": "🛍️",
-      "color": "#F472B6",
+      "category": "娛樂",
+      "amount": -2316.0,
+      "icon": "🎮",
+      "color": "#A78BFA",
       "group": "variable"
     },
     {
@@ -63,10 +70,10 @@
       "group": "variable"
     },
     {
-      "category": "娛樂",
-      "amount": -1736.0,
-      "icon": "🎮",
-      "color": "#A78BFA",
+      "category": "飲料",
+      "amount": -1217.0,
+      "icon": "🧋",
+      "color": "#FB923C",
       "group": "variable"
     },
     {
@@ -81,13 +88,6 @@
       "amount": -1112.0,
       "icon": "👕",
       "color": "#F472B6",
-      "group": "variable"
-    },
-    {
-      "category": "飲料",
-      "amount": -955.0,
-      "icon": "🧋",
-      "color": "#FB923C",
       "group": "variable"
     },
     {
@@ -923,7 +923,7 @@
     },
     {
       "date": "2026-12-25",
-      "total": -11623.0,
+      "total": -16688.0,
       "items": [
         {
           "date": "2026-12-25",
@@ -932,6 +932,54 @@
           "amount": -11623.0,
           "icon": "🏠",
           "group": "fixed"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "餐點",
+          "item": "澳式早午餐",
+          "amount": -1223.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "飲料",
+          "item": "華得來",
+          "amount": -132.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "飲料",
+          "item": "得正",
+          "amount": -130.0,
+          "icon": "🧋",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "娛樂",
+          "item": "招財貓玩偶",
+          "amount": -580.0,
+          "icon": "🎮",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "餐點",
+          "item": "海底撈",
+          "amount": -2000.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-25",
+          "category": "購物",
+          "item": "不鏽鋼鍋",
+          "amount": -1000.0,
+          "icon": "🛍️",
+          "group": "variable"
         }
       ]
     }
@@ -1632,6 +1680,54 @@
       "amount": -11623.0,
       "icon": "🏠",
       "group": "fixed"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "餐點",
+      "item": "澳式早午餐",
+      "amount": -1223.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飲料",
+      "item": "華得來",
+      "amount": -132.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "飲料",
+      "item": "得正",
+      "amount": -130.0,
+      "icon": "🧋",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "娛樂",
+      "item": "招財貓玩偶",
+      "amount": -580.0,
+      "icon": "🎮",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "餐點",
+      "item": "海底撈",
+      "amount": -2000.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-25",
+      "category": "購物",
+      "item": "不鏽鋼鍋",
+      "amount": -1000.0,
+      "icon": "🛍️",
+      "group": "variable"
     }
   ]
 }

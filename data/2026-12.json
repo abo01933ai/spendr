@@ -2,9 +2,9 @@
   "month": "2026-12",
   "year": 2026,
   "monthNum": 12,
-  "total": -140795.0,
-  "fixedTotal": -29494.0,
-  "variableTotal": -111301.0,
+  "total": -146777.0,
+  "fixedTotal": -33382.0,
+  "variableTotal": -113395.0,
   "categories": [
     {
       "category": "交通",
@@ -22,7 +22,7 @@
     },
     {
       "category": "餐點",
-      "amount": -15387.0,
+      "amount": -17481.0,
       "icon": "🍱",
       "color": "#F87171",
       "group": "variable"
@@ -42,18 +42,18 @@
       "group": "fixed"
     },
     {
+      "category": "訂閱",
+      "amount": -7787.0,
+      "icon": "📱",
+      "color": "#94e1df",
+      "group": "fixed"
+    },
+    {
       "category": "購物",
       "amount": -3948.0,
       "icon": "🛍️",
       "color": "#F472B6",
       "group": "variable"
-    },
-    {
-      "category": "訂閱",
-      "amount": -3899.0,
-      "icon": "📱",
-      "color": "#94e1df",
-      "group": "fixed"
     },
     {
       "category": "娛樂",
@@ -982,6 +982,36 @@
           "group": "variable"
         }
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "total": -5982.0,
+      "items": [
+        {
+          "date": "2026-12-26",
+          "category": "訂閱",
+          "item": "產業動能 App",
+          "amount": -3888.0,
+          "icon": "📱",
+          "group": "fixed"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "餐點",
+          "item": "肉次方",
+          "amount": -2000.0,
+          "icon": "🍱",
+          "group": "variable"
+        },
+        {
+          "date": "2026-12-26",
+          "category": "餐點",
+          "item": "7-11",
+          "amount": -94.0,
+          "icon": "🍱",
+          "group": "variable"
+        }
+      ]
     }
   ],
   "transactions": [
@@ -1727,6 +1757,30 @@
       "item": "不鏽鋼鍋",
       "amount": -1000.0,
       "icon": "🛍️",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "訂閱",
+      "item": "產業動能 App",
+      "amount": -3888.0,
+      "icon": "📱",
+      "group": "fixed"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "餐點",
+      "item": "肉次方",
+      "amount": -2000.0,
+      "icon": "🍱",
+      "group": "variable"
+    },
+    {
+      "date": "2026-12-26",
+      "category": "餐點",
+      "item": "7-11",
+      "amount": -94.0,
+      "icon": "🍱",
       "group": "variable"
     }
   ]
